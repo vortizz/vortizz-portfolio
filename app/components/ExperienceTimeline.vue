@@ -1,28 +1,36 @@
 <script setup lang="ts">
 type RelatedProject = {
-  title: string
-  path: string
-}
+  title: string;
+  path: string;
+};
 
 type TimelineItem = {
-  range: string
-  company: string
-  companyUrl?: string
-  title: string
-  impact: string
-  stack: string[]
-  relatedProjects?: RelatedProject[]
-}
+  range: string;
+  company: string;
+  companyUrl?: string;
+  title: string;
+  impact: string;
+  stack: string[];
+  relatedProjects?: RelatedProject[];
+};
 
 const timeline: TimelineItem[] = [
   {
-    range: "Nov 2024 - Present",
+    range: "Nov 2024 - May 2026",
     company: "ClimaSens",
     companyUrl: "https://www.climasens.com/",
     title: "Frontend Engineer",
     impact:
-      "Leading frontend delivery for a production climate intelligence platform, expanding flood, fire, heat, and wind analysis across map-heavy workflows while keeping long-horizon scenario exploration scalable and performant.",
-    stack: ["Vue.js", "Nuxt.js", "Tailwind CSS", "Mapbox GL JS", "Firebase", "Carbon Vue", "JavaScript/TypeScript"],
+      "Led frontend delivery for a production climate intelligence platform, expanding flood, fire, heat, and wind analysis across map-heavy workflows while keeping long-horizon scenario exploration scalable and performant.",
+    stack: [
+      "Vue.js",
+      "Nuxt.js",
+      "Tailwind CSS",
+      "Mapbox GL JS",
+      "Firebase",
+      "Carbon Vue",
+      "JavaScript/TypeScript",
+    ],
     relatedProjects: [
       {
         title: "Climate Risk Map Platform",
@@ -37,7 +45,17 @@ const timeline: TimelineItem[] = [
     title: "Data Engineer",
     impact:
       "Developed and maintained applications that process, record, and manage payments and financial data across multiple funds, supporting structured operations and securitisation workflows with accuracy, reliability, and scalability across agribusiness, fintech, commercial, and real estate credit.",
-    stack: ["Databricks", "Python", "PySpark", "React.js", "Remix", "Tailwind CSS", "TypeScript", "SQL", "AWS"],
+    stack: [
+      "Databricks",
+      "Python",
+      "PySpark",
+      "React.js",
+      "Remix",
+      "Tailwind CSS",
+      "TypeScript",
+      "SQL",
+      "AWS",
+    ],
   },
   {
     range: "Dec 2023 - Feb 2024",
@@ -46,7 +64,13 @@ const timeline: TimelineItem[] = [
     title: "Full-Stack Engineer",
     impact:
       "Shipped campaign application work for Burger King's AI-driven Whopper experience, connecting a multi-step frontend flow to backend and generation services so users could move cleanly from configuration to final submission.",
-    stack: ["React.js", "Redux", "Material UI", "Tailwind CSS", "JavaScript/TypeScript"],
+    stack: [
+      "React.js",
+      "Redux",
+      "Material UI",
+      "Tailwind CSS",
+      "JavaScript/TypeScript",
+    ],
     relatedProjects: [
       {
         title: "BK Million Dollar Whopper Platform",
@@ -99,7 +123,16 @@ const timeline: TimelineItem[] = [
     title: "Full Stack Engineer → Technical Lead",
     impact:
       "Built and stabilized core features for a nationwide insurance sales platform, supporting proposal workflows, governance controls, and validation-heavy user journeys in a large production operation.",
-    stack: ["Node.js", "Express.js", "Vue.js", "Neo4j", "BootstrapVue", "Vuetify", "AWS S3", "JavaScript/TypeScript"],
+    stack: [
+      "Node.js",
+      "Express.js",
+      "Vue.js",
+      "Neo4j",
+      "BootstrapVue",
+      "Vuetify",
+      "AWS S3",
+      "JavaScript/TypeScript",
+    ],
     relatedProjects: [
       {
         title: "QualiVendas Insurance Sales Platform",
@@ -114,23 +147,35 @@ const timeline: TimelineItem[] = [
     title: "Backend Engineer",
     impact:
       "Worked as a backend engineer on a Bradesco engagement, helping build a system that validated source code across multiple programming languages and automatically enforced client requirements during the commit process.",
-    stack: ["Visual Basic (VB)", "C#", "ASP.NET", "SQL Server", "Vue.js", "JavaScript"],
+    stack: [
+      "Visual Basic (VB)",
+      "C#",
+      "ASP.NET",
+      "SQL Server",
+      "Vue.js",
+      "JavaScript",
+    ],
   },
-]
+];
 </script>
 
 <template>
   <section id="experience" class="mt-20 scroll-mt-24">
     <div class="flex items-end justify-between gap-6">
       <div>
-        <h2 class="text-2xl font-semibold tracking-tight">Experience Timeline</h2>
+        <h2 class="text-2xl font-semibold tracking-tight">
+          Experience Timeline
+        </h2>
         <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">
-          Roles across frontend, backend, and data work, tied to the case studies that show the work in more detail.
+          Roles across frontend, backend, and data work, tied to the case
+          studies that show the work in more detail.
         </p>
       </div>
     </div>
 
-    <ol class="relative mt-8 space-y-5 border-s border-slate-200 dark:border-slate-700">
+    <ol
+      class="relative mt-8 space-y-5 border-s border-slate-200 dark:border-slate-700"
+    >
       <li
         v-for="item in timeline"
         :key="`${item.company}-${item.range}`"
@@ -140,12 +185,18 @@ const timeline: TimelineItem[] = [
           class="absolute -left-1.75 top-6 h-3 w-3 rounded-full bg-cyan-500 ring-4 ring-white dark:ring-slate-950"
         />
 
-        <article class="rounded-xl border border-slate-200 bg-white/70 p-4 backdrop-blur dark:border-slate-800 dark:bg-slate-950/60">
-          <p class="inline-flex rounded-full border border-slate-200 bg-white/80 px-2.5 py-1 text-[11px] font-medium uppercase tracking-wide text-slate-600 dark:border-slate-700 dark:bg-slate-900/80 dark:text-slate-300">
+        <article
+          class="rounded-xl border border-slate-200 bg-white/70 p-4 backdrop-blur dark:border-slate-800 dark:bg-slate-950/60"
+        >
+          <p
+            class="inline-flex rounded-full border border-slate-200 bg-white/80 px-2.5 py-1 text-[11px] font-medium uppercase tracking-wide text-slate-600 dark:border-slate-700 dark:bg-slate-900/80 dark:text-slate-300"
+          >
             {{ item.range }}
           </p>
 
-          <h3 class="mt-3 flex flex-wrap items-center gap-x-2 gap-y-1 text-base font-semibold text-slate-900 dark:text-slate-100">
+          <h3
+            class="mt-3 flex flex-wrap items-center gap-x-2 gap-y-1 text-base font-semibold text-slate-900 dark:text-slate-100"
+          >
             <a
               v-if="item.companyUrl"
               :href="item.companyUrl"
@@ -157,10 +208,14 @@ const timeline: TimelineItem[] = [
               <span aria-hidden="true" class="text-[11px]">↗</span>
             </a>
             <span v-else>{{ item.company }}</span>
-            <span class="text-slate-500 dark:text-slate-400">- {{ item.title }}</span>
+            <span class="text-slate-500 dark:text-slate-400"
+              >- {{ item.title }}</span
+            >
           </h3>
 
-          <p class="mt-2 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
+          <p
+            class="mt-2 text-sm leading-relaxed text-slate-600 dark:text-slate-300"
+          >
             {{ item.impact }}
           </p>
 
@@ -175,8 +230,13 @@ const timeline: TimelineItem[] = [
             </UBadge>
           </div>
 
-          <div v-if="item.relatedProjects?.length" class="mt-4 border-t border-slate-200 pt-4 dark:border-slate-800">
-            <p class="text-xs font-medium uppercase tracking-[0.18em] text-slate-500 dark:text-slate-400">
+          <div
+            v-if="item.relatedProjects?.length"
+            class="mt-4 border-t border-slate-200 pt-4 dark:border-slate-800"
+          >
+            <p
+              class="text-xs font-medium uppercase tracking-[0.18em] text-slate-500 dark:text-slate-400"
+            >
               Related case studies
             </p>
 
