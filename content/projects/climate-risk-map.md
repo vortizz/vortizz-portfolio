@@ -46,7 +46,7 @@ Climasens is an enterprise climate risk platform that helps businesses and gover
 
 The platform supports multiple hazards, including floods, fire, extreme heat, and wind. It allows users to analyze risk across different time horizons, from short-term events to long-term projections spanning decades.
 
-I lead the frontend of the platform. For over a year, I have been responsible for building and evolving the map experience, data visualization flows, and interactive features in a complex geospatial SaaS product.
+I led the frontend of the platform. For over a year, I was responsible for building and evolving the map experience, data visualization flows, and interactive features in a complex geospatial SaaS product.
 
 ::callout{type="info" title="Project Scope"}
 This case study focuses on my frontend work: architecture decisions, Mapbox integration, dynamic hazard layers, API integration, performance optimization, component refactoring, and translating Figma designs into production-ready features.
@@ -58,14 +58,14 @@ This case study focuses on my frontend work: architecture decisions, Mapbox inte
 
 ::contribution{role="Frontend Lead"}
 
-- Lead frontend architecture across map, analytics, and interaction layers
-- Develop new features for an evolving enterprise SaaS product
-- Maintain and refactor existing components to improve scalability and code quality
-- Integrate frontend features with backend risk and analytics APIs
-- Manage `Mapbox GL JS` layers for multiple climate hazards
-- Build dynamic indicators, filters, overlays, and data visualization components
-- Optimize performance for map rendering and data-heavy interfaces
-- Translate Figma designs into production-ready components using `Nuxt`, `Vue`, `Carbon Vue`, and `Tailwind CSS`
+- Led frontend architecture across map, analytics, and interaction layers
+- Developed new features for an evolving enterprise SaaS product
+- Maintained and refactored existing components to improve scalability and code quality
+- Integrated frontend features with backend risk and analytics APIs
+- Managed `Mapbox GL JS` layers for multiple climate hazards
+- Built dynamic indicators, filters, overlays, and data visualization components
+- Optimized performance for map rendering and data-heavy interfaces
+- Translated Figma designs into production-ready components using `Nuxt`, `Vue`, `Carbon Vue`, and `Tailwind CSS`
 
 ::
 
@@ -180,4 +180,4 @@ I refactored large map and analytics components into modular composables and reu
 
 ## Impact
 
-This project represents my most advanced frontend work to date. I have led the evolution of a production climate intelligence platform, focusing on scalability, maintainability, and performance. My contributions ensure the frontend can safely grow as new hazards, datasets, and analytics capabilities are added over time.
+This project represents my most advanced frontend work to date. I led the evolution of a production climate intelligence platform, focusing on scalability, maintainability, and performance. My contributions set the frontend up to safely grow as new hazards, datasets, and analytics capabilities are added over time.
